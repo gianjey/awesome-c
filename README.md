@@ -1,5 +1,24 @@
 # Awesome C #
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [oz123/awesome-c](https://github.com/oz123/awesome-c), a curated list of open source software and learning material for the C language. Most of the history (461 of 512 commits) is by Koz Ross; the fork stops at the upstream commit of 2019-10-21 and adds nothing of its own apart from this section.
+
+The repository contains only text: `README.md` (the list), `CONTRIBUTING.md` and `LICENSE` (Creative Commons Attribution-ShareAlike 4.0).
+
+As the original text below states, the list indexes only open source code and only pure C: nothing related to C++ is included. It has about 490 entries in 36 categories, in alphabetical order. Each entry is a link with a short description and, for software, the SPDX code of its license.
+
+- **Libraries by area**: AI, compression, concurrency and parallelism, crypto, database, data structures, game programming, graphics, graphical user interface, hashing, lexing and parsing, memory management, multimedia, networking and internet, numerical, regex, serialization, standard libraries, string manipulation, structured file processing (CSV, JSON, INI, XML, YAML and others), web frameworks.
+- **Development tools**: benchmarking, build systems, compilers, debugging, documentation generation, editors and text editor extensions, profiling, testing, tools, Windows environments.
+- **Learning, reference and tutorials**: online resources and books, divided into reference, beginner, intermediate and advanced, plus online self-study courses.
+- **Source code collections**, **Frameworks** and **Utilities**.
+
+The largest categories are Utilities (54 entries), Networking and Internet (32), Compression and Numerical (25 each) and Game Programming (24).
+
+---
+
 A curated list of C good stuff. This list contains *only* [open source][13]
 code (as defined by the linked Open Source Definition), and sellers who
 aren't evil for physical resources.
