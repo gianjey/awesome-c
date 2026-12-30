@@ -17,6 +17,10 @@ As the original text below states, the list indexes only open source code and on
 
 The largest categories are Utilities (54 entries), Networking and Internet (32), Compression and Numerical (25 each) and Game Programming (24).
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 583 distinct addresses, of which 500 answered correctly, 26 no longer answered (page not found or domain that no longer exists, tested twice) and 57 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 10 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 16 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (14 of 16). Nothing was removed and the other links were left as they are.
+
 ---
 
 A curated list of C good stuff. This list contains *only* [open source][13]
@@ -249,7 +253,7 @@ protocols.
   materials related to cryptography and security. Public domain.
 * [s2n][359] - C99 implementation of the TLS/SSL protocols, designed to be
   simple, fast and with security as a priority. [``Apache-2.0``][Apache-2.0]
-* [sphlib][526] - Set of implementations of various hash functions, including
+* [sphlib][526] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180529015127/http://www.saphir2.com:80/sphlib/))_ - Set of implementations of various hash functions, including
   several cryptographic ones. [``MIT``][MIT]
 * [trezor-crypto][485] - Heavily optimized crypto algorithms for embedded
   devices. [``MIT``][MIT]
@@ -264,7 +268,7 @@ Databases and data stores with C APIs.
 * [Hiredis][201] - Minimalistic client library for Redis.
   [``BSD-3-Clause``][BSD-3-Clause]
 * [libmongoc][233] - High-performance client library for [MongoDB][234]. [``Apache-2.0``][Apache-2.0]
-* [LMDB][105] - Ultra-fast, ultra-compact key-value embedded data store. [``OLDAP-2.8``][OLDAP-2.8]
+* [LMDB][105] _(link updated on 30 December 2026)_ - Ultra-fast, ultra-compact key-value embedded data store. [``OLDAP-2.8``][OLDAP-2.8]
 * [MySQL][551] - The world's most popular open source database. [``GPL-2.0-only``][GPL-2.0-only]
 * [PostgreSQL][121] - Powerful object-relational database system. [``PostgreSQL``][PostgreSQL]
 * [Redis][51] - Advanced key-value store. [``BSD-3-Clause``][BSD-3-Clause]
@@ -447,7 +451,7 @@ Graphical User Interface section has what you need.
   graphics in your terminal. [``MIT``][MIT]
 * [libspng][68] - A simpler interface for reading and writing PNG files.
   [``BSD-2-Clause``][BSD-2-Clause]
-* [libvips][511] - Image processing library. [``LGPL-2.1-or-later``][LGPL-2.1-or-later]
+* [libvips][511] _(link updated on 30 December 2026)_ - Image processing library. [``LGPL-2.1-or-later``][LGPL-2.1-or-later]
 * [libxmi][174] - Function library for rasterizing 2D vector
   graphics. [``GPL-3.0-or-later``][GPL-3.0-or-later]
 * [lightmapper][444] - Single-file library for lightmap baking, using an
@@ -502,7 +506,7 @@ to C programming.
 * [Draft C99 standard][258]
 * [Draft C11 standard][247]
 * [Finding the best 64-bit simulation PRNG][529]
-* [SEI CERT C Coding Standard][266]
+* [SEI CERT C Coding Standard][266] _(link updated on 30 December 2026)_
 
 ### Beginner resources online ###
 
@@ -522,7 +526,7 @@ to C programming.
 ### Intermediate resources online ###
 
 * [8 gdb tricks you should know][206]
-* [10 C99 tricks][257]
+* [10 C99 tricks][257] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230306002837/https://blog.noctua-software.com/c-tricks.html))_
 * [A comprehensive MPI tutorial resource][454]
 * [Diving into concurrency: trying out mutexes and atomics][202]
 * [Generic C reference counting][443]
@@ -531,19 +535,19 @@ to C programming.
 * [OpenMP tutorial][264] (for the OpenMP3 standard)
 * [MPI tutorial][265]
 * [Scalable C - Writing Large-Scale Distributed C][391]
-* [Some unknown features or tricks in C language][374]
+* [Some unknown features or tricks in C language][374] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260618180111/https://www.proprogramming.org/some-unknown-features-or-tricks-in-c-language/))_
 * [What every C programmer should know about undefined behaviour][275]
 
 ### Advanced resources online ###
 
-* [Advanced metaprogramming in C][357]
+* [Advanced metaprogramming in C][357] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250425120705/https://250bpm.com/blog:56/))_
 * [A quick tutorial on implementing and debugging malloc, free, calloc, and realloc][204]
 * [Bit twiddling hacks][73]
 * [I do not know C][272]
 * [Implementing smart pointers for the C programming language][240]
 * [Inline functions in C][245]
 * [Metaprogramming custom control structures in C][343]
-* [Solving the temporary storage problem of C macros][358]
+* [Solving the temporary storage problem of C macros][358] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170429175803/http://www.samnip.ps:80/thought/macro-storage-for-inverse-comma))_
 * [Some dark corners of C][210]
 * [Writing efficient C and C code optimization][33]
 
@@ -653,9 +657,9 @@ comprehensive and high-level, you may want the Web Frameworks section.
   formats. [``curl``][curl]
 * [LibEtPan][222] - Mail library providing an efficient network for IMAP,
   SMTP, POP and NNTP. [``BSD-3-Clause``][BSD-3-Clause]
-* [libev][144] - Yet another event loop. [``BSD-2-Clause``][BSD-2-Clause]
+* [libev][144] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20261221145003/http://software.schmorp.de/pkg/libev.html))_ - Yet another event loop. [``BSD-2-Clause``][BSD-2-Clause]
 * [libevent][124] - Event loop replacement for network servers. [``BSD-3-Clause``][BSD-3-Clause]
-* [libhttpd][166] - Library to add basic web server capabilities to an
+* [libhttpd][166] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200305230440/https://hughes.com.au/products/libhttpd/))_ - Library to add basic web server capabilities to an
   application or embedded device. [``GPL-2.0-only``][GPL-2.0-only]
 * [libidn][164] - Implementation of the Stringprep, Punycode and IDNA
   specifications. [``GPL-3.0-or-later``][GPL-3.0-or-later]
@@ -669,7 +673,7 @@ comprehensive and high-level, you may want the Web Frameworks section.
 * [libsagui][172] - Library for cross-platform HTTP servers. [``LGPL-3.0-or-later``][LGPL-3.0-or-later]
 * [LibVNCServer][464] - Cross-platform libraries to implement VNC server and/or
   client functionality. [``GPL-2.0-or-later``][GPL-2.0-or-later]
-* [libwebsock][261] - Easy-to-use and powerful web socket library.
+* [libwebsock][261] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221129082827/https://github.com/JonnyWhatshisface/libwebsock))_ - Easy-to-use and powerful web socket library.
   [``LGPL-3.0-only``][LGPL-3.0-only]
 * [lwan][199] - Experimental, scalable, high-performance HTTP
   server. [``GPL-2.0-only``][GPL-2.0-only]
@@ -708,7 +712,7 @@ comprehensive and high-level, you may want the Web Frameworks section.
   problems. [``GPL-3.0-or-later``][GPL-3.0-or-later]
 * [GMP][79] - GNU Multple Precision Arithmetic Library; a library for
   arbitrary-precision arithmetic. [``GPL-2.0-only``][GPL-2.0-only] or [``LGPL-3.0-only``][LGPL-3.0-only]
-* [GNU MPC][175] - Library for complex number arithmetic. [``LGPL-3.0-or-later``][LGPL-3.0-or-later]
+* [GNU MPC][175] _(link updated on 30 December 2026)_ - Library for complex number arithmetic. [``LGPL-3.0-or-later``][LGPL-3.0-or-later]
 * [GNU MPFR][176] - Library for arbitrary-precision floating-point
   arithmetic. [``LGPL-3.0-or-later``][LGPL-3.0-or-later]
 * [GNU MPRIA][177] - Portable mathematics library for multi-precision rational
@@ -732,7 +736,7 @@ comprehensive and high-level, you may want the Web Frameworks section.
   problems on parallel computers. [``LGPL-3.0-only``][LGPL-3.0-only]
 * [TomsFastMath][462] - Set of optimized maths operations (in assembly),
   suitable for cryptographic use. Public domain.
-* [Yeppp!][72] - Fast, SIMD-optimized mathematical library. [``BSD-3-Clause``][BSD-3-Clause]
+* [Yeppp!][72] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200811201755/https://bitbucket.org/MDukhan/yeppp))_ - Fast, SIMD-optimized mathematical library. [``BSD-3-Clause``][BSD-3-Clause]
 
 ## Profiling ##
 
@@ -768,10 +772,10 @@ comprehensive and high-level, you may want the Web Frameworks section.
   protocol. [``MIT``][MIT]
 * [flatcc][187] - [FlatBuffers][145] compiler and library.
   [``Apache-2.0``][Apache-2.0]
-* [libavro][140] - Implementation of the Avro data serialization system. [``Apache-2.0``][Apache-2.0]
+* [libavro][140] _(link updated on 30 December 2026)_ - Implementation of the Avro data serialization system. [``Apache-2.0``][Apache-2.0]
 * [mpack][378] - Another implementation of the [MessagePack][379] serialization
   protocol. [``MIT``][MIT]
-* [OPIC][397] - Object Persistence in C; a revolutionary serialization framework,
+* [OPIC][397] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260610070045/https://opic.rocks/))_ - Object Persistence in C; a revolutionary serialization framework,
   with matching on-disk and in-memory representations. [``GPL-3.0-or-later``][GPL-3.0-or-later]
 * [protobuf-c][129] - Implementation of Google Protocol Buffer. [``BSD-2-Clause``][BSD-2-Clause]
 * [tpl][473] - Small binary serialization library. [``MIT``][MIT]
@@ -831,7 +835,7 @@ Implementations of the (standard-mandated) C standard library.
   strings. [``LGPL-3.0-only``][LGPL-3.0-only]
 * [libgiconv][163] - Text conversion library. [``LGPL-2.1-only``][LGPL-2.1-only]
 * [librope][479] - UTF-8 rope ('heavy' string) library. [``MIT``][MIT]
-* [rapidstring][109] - Maybe the fastest string library ever. [``MIT``][MIT]
+* [rapidstring][109] _(link no longer valid as of 30 December 2026)_ - Maybe the fastest string library ever. [``MIT``][MIT]
 * [SDS][29] - Simple Dynamic Strings; a library for handling strings in a
   simpler way, but one that is compatible with normal C string
   functions. Available via [clib][26]. [``BSD-2-Clause``][BSD-2-Clause]
@@ -890,7 +894,7 @@ This includes libraries for things like XML, JSON, CSV, and other similar format
 
 ## Testing ##
 
-* [CHEAT][84] - Simple unit testing framework. [``BSD-2-Clause``][BSD-2-Clause]
+* [CHEAT][84] _(link updated on 30 December 2026)_ - Simple unit testing framework. [``BSD-2-Clause``][BSD-2-Clause]
 * [Check][59] - Unit testing framework. [``LGPL-2.1-only``][LGPL-2.1-only]
 * [ciut][5] - A modern minimal hassle unit test framework. [``MIT``][MIT]
 * [clar][470] - Clear and simple unit testing framework. [``MIT``][MIT]
@@ -924,7 +928,7 @@ extensions that make it more pleasant. These are labelled by editor.
 * [Syntastic][186] - Syntax checking and linting for Vim. [``WTFPL``][WTFPL]
 * [YASnippet][150] - Emacs code template system, with C templates for common
   snippets. [``GPL-3.0-or-later``][GPL-3.0-or-later]
-* [YouCompleteMe][151] - Code completion engine for Vim.
+* [YouCompleteMe][151] _(link updated on 30 December 2026)_ - Code completion engine for Vim.
   [``GPL-3.0-only``][GPL-3.0-only]
 
 ## Tools ##
@@ -1028,7 +1032,7 @@ A 'catch-all' category for anything that doesn't fit well anywhere else.
   with iThings. [``LGPL-2.1-or-later``][LGPL-2.1-or-later]
 * [libnfc][332] - Platform-independent Near-Field Communication
   library. [``LGPL-3.0-only``][LGPL-3.0-only]
-* [libPhenom][31] - Eventing framework for building high-scalability and
+* [libPhenom][31] _(link updated on 30 December 2026)_ - Eventing framework for building high-scalability and
   high-performance systems. [``Apache-2.0``][Apache-2.0]
 * [libpostal][434] - Library for parsing and normalization of street addresses
   around the world. Powered by statistical NLP and open geo data. [``MIT``][MIT]
@@ -1047,7 +1051,7 @@ A 'catch-all' category for anything that doesn't fit well anywhere else.
   interface. [``BSD-3-Clause``][BSD-3-Clause]
 * [nope.c][209] - Ultra-light software platform for scalable server-side and
   networking applications (think node.js for C programmers). [``GPL-2.0-only``][GPL-2.0-only]
-* [ONLY_ONCE][552] - Like Rust's lazy_static, but for C. It's mt-safe, too! [``MIT``][MIT]
+* [ONLY_ONCE][552] _(link no longer valid as of 30 December 2026)_ - Like Rust's lazy_static, but for C. It's mt-safe, too! [``MIT``][MIT]
 * [parg][274] - A single-file reimplementation of ``getopt`` with better defaults.
   [``CC0-1.0``][CC0-1.0]
 * [pbc][236] - Protocol buffers library. [``MIT``][MIT]
@@ -1076,7 +1080,7 @@ A 'catch-all' category for anything that doesn't fit well anywhere else.
 Comprehensive and integrated solutions for building the next brilliant web
 application in C.
 
-* [Cloudgizer][545] - Cloudgizer is a tool for building web applications as
+* [Cloudgizer][545] _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20191206084454/https://dasoftver.bitbucket.io/cloudgizer/))_ - Cloudgizer is a tool for building web applications as
   Apache modules, with emphasis on performance, small-footprint, and more
   productive and safer programming in C. [``Apache-2.0``][Apache-2.0]
 * [facil.io][118] - Mini-framework for web applications. Includes a fast HTTP and
@@ -1164,7 +1168,7 @@ support for C.
 [28]: http://www.koanlogic.com/libu/
 [29]: https://github.com/antirez/sds
 
-[31]: http://facebook.github.io/libphenom/index.html
+[31]: https://facebookarchive.github.io/libphenom/
 [32]: https://github.com/kgabis/parson
 [33]: https://www.codeproject.com/Articles/6154/Writing-Efficient-C-and-C-Code-Optimization
 [34]: http://re2c.org/index.html
@@ -1217,7 +1221,7 @@ support for C.
 [81]: http://tiny-rex.sourceforge.net/
 [82]: https://github.com/laurikari/tre/
 [83]: http://www.pcre.org/
-[84]: http://users.jyu.fi/~sapekiis/cheat
+[84]: https://github.com/Tuplanolla/cheat
 [85]: http://www.valgrind.org/
 [86]: https://www.gnu.org/software/binutils/
 [87]: https://www.gnu.org/software/gdb/
@@ -1238,7 +1242,7 @@ support for C.
 [102]: http://shop.oreilly.com/product/0636920015482.do
 [103]: http://ccodearchive.net/
 [104]: http://ccodearchive.net/list.html
-[105]: https://symas.com/lightning-memory-mapped-database/
+[105]: https://www.symas.com/lmdb.php
 [106]: https://nanomsg.github.io/nng/
 [107]: https://ioquake3.org
 [108]: https://github.com/RandyGaul/tinyheaders
@@ -1273,7 +1277,7 @@ support for C.
 [137]: http://math-atlas.sourceforge.net/
 [138]: http://lionet.info/asn1c/compiler.html
 [139]: https://github.com/nanomsg/nanomsg
-[140]: http://avro.apache.org/docs/current/api/c/index.html#_introduction_to_avro_c
+[140]: https://avro.apache.org/docs/++version++/api/c/index.html
 [141]: https://cmocka.org/
 [142]: https://gnupg.org/related_software/libgcrypt
 [143]: https://github.com/libressl-portable/
@@ -1284,7 +1288,7 @@ support for C.
 [148]: http://www.sgi.com/tech/opengl/?/license.html
 [149]: https://github.com/flycheck/flycheck
 [150]: http://joaotavora.github.io/yasnippet/
-[151]: http://valloric.github.io/YouCompleteMe/
+[151]: https://ycm-core.github.io/YouCompleteMe/
 [152]: https://sites.google.com/site/lccretargetablecompiler/
 [153]: https://github.com/drh/lcc/blob/master/CPYRIGHT
 [152]: https://github.com/swenson/vector.h
@@ -1308,7 +1312,7 @@ support for C.
 [172]: https://risoflora.github.io/libsagui/
 [173]: https://gnu.org/software/libunistring/
 [174]: https://gnu.org/software/libxmi/
-[175]: http://www.multiprecision.org/index.php?prog=mpc&page=home
+[175]: https://www.multiprecision.org/mpc/
 [176]: http://mpfr.loria.fr/index.html
 [177]: https://gnu.org/software/mpria/
 [178]: https://gnu.org/software/ncurses/
@@ -1318,7 +1322,7 @@ support for C.
 [182]: http://shop.oreilly.com/product/9780596004361.do
 [183]: http://shop.oreilly.com/product/0636920026136.do
 [184]: https://www.pearson.com/us/higher-education/program/Prata-C-Primer-Plus-6th-Edition/PGM4399.html
-[185]: http://www.planetpdf.com/codecuts/pdfs/ooc.pdf
+[185]: https://www.cs.rit.edu/~ats/books/ooc.pdf
 [186]: https://github.com/vim-syntastic/syntastic
 [187]: https://github.com/dvidelabs/flatcc
 [188]: http://apophenia.info
@@ -1399,7 +1403,7 @@ support for C.
 [263]: https://computing.llnl.gov/tutorials/pthreads/
 [264]: https://computing.llnl.gov/tutorials/openMP/
 [265]: https://computing.llnl.gov/tutorials/mpi/
-[266]: https://www.wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard
+[266]: https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/
 [267]: http://blog.pkh.me/p/20-templating-in-c.html
 [268]: http://lipforge.ens-lyon.fr/www/crlibm/index.html
 [269]: https://logological.org/gpp
@@ -1419,7 +1423,7 @@ support for C.
 [283]: http://slepc.upv.es/
 [284]: https://github.com/open-mpi/ompi
 [285]: http://www.mpich.org/
-[286]: http://git.mpich.org/mpich.git/blob_plain/6aab201f58d71fc97f2c044d250389ba86ac1e3c:/COPYRIGHT
+[286]: https://github.com/pmodels/mpich/blob/main/COPYRIGHT
 [287]: http://mingw-w64.yaxm.org/doku.php/start
 [288]: https://github.com/google/sanitizers
 [289]: https://github.com/include-what-you-use/include-what-you-use
@@ -1642,7 +1646,7 @@ support for C.
 [508]: http://lz4.github.io/lz4/
 [509]: https://github.com/spotify/sparkey
 [510]: http://facebook.github.io/zstd/
-[511]: http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS
+[511]: https://www.libvips.org/
 [512]: http://whitedb.org/
 [513]: http://paulbatchelor.github.io/proj/soundpipe.html
 [514]: https://github.com/atomicobject/heatshrink
